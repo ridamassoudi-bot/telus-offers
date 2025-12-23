@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TELUS FIFA CSR PureFibre Offers Summary</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        .header {
+            background: #4B0082;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .region-section {
+            margin-bottom: 40px;
+        }
+
+        .region-title {
+            background: #667eea;
+            color: white;
+            padding: 15px 20px;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .offer-card {
+            background: #f8f9fa;
+            border-left: 4px solid #4B0082;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .offer-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .discount-amount {
+            color: #28a745;
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+        .promo-code {
+            background: #4B0082;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .duration-badge {
+            background: #17a2b8;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+
+        .eligibility-box {
+            background: white;
+            border: 2px solid #e9ecef;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 15px;
+        }
+
+        .eligibility-box h4 {
+            color: #4B0082;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .eligibility-box ul {
+            margin-left: 20px;
+            color: #333;
+        }
+
+        .eligibility-box li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        .notes-box {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 4px;
+        }
+
+        .notes-box h4 {
+            color: #856404;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .notes-box ul {
+            margin-left: 20px;
+            color: #856404;
+        }
+
+        .notes-box li {
+            margin-bottom: 8px;
+        }
+
+        .exclusion-badge {
+            background: #dc3545;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+
+        .download-btn {
+            background: #4B0082;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+
+        .download-btn:hover {
+            background: #667eea;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            color: #666;
+            font-size: 12px;
+        }
+
+        .offer-description {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+    </style>
+
+    <script>
+      
+      const files = {
+        
+      }
+    
+
+
+      window.fs = {}
+      window.fs.readFile = (fileName) => {
+        // return array buffer
+        return new Promise((resolve) => {
+          const content = files[fileName]
+          const decoded = atob(content)
+          const arr = new Uint8Array(decoded.length)
+          for (let i = 0; i < decoded.length; i++) {
+            arr[i] = decoded.charCodeAt(i)
+          }
+          resolve(arr)
+        })
+      }
+
+      // stub out window.user.get, window.db.get and window.db.set so that it works when you download the html doc
+      window.db = {}
+      window.db.get = (key) => {
+        // use localStorage to store the artifact
+        const value = localStorage.getItem(key)
+        if (value) {
+          return JSON.parse(value)
+        }
+
+        return null
+      }
+
+      window.db.set = (key, value) => {
+        // use localStorage to store the artifact
+        localStorage.setItem(key, JSON.stringify(value))
+      }
+
+      window.user = {}
+      window.user.get = () => {
+        return {
+          userId: "user-id-placeholder",
+          email: "placeholder@test.com"
+        }
+      }
+
+    </script>
+    </head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🌐 TELUS FIFA CSR PureFibre Offers</h1>
+            <p>Customer Retention Offers for Ontario & Quebec</p>
+        </div>
+
+        <div class="content">
+            <!-- Ontario & Quebec Section -->
+            <div class="region-section">
+                <div class="region-title">🍁 Ontario & Quebec - PureFibre Internet Offers</div>
+                
+                <!-- $10 Offer -->
+                <div class="offer-card">
+                    <div class="offer-header">
+                        <div>
+                            <span class="discount-amount">$10 OFF/month</span>
+                            <span class="duration-badge">12 months</span>
+                        </div>
+                        <span class="promo-code">PFERET10</span>
+                    </div>
+                    <div class="offer-description">
+                        Additional $10 off/mo for 12 months on top of in-market offers
+                        <span class="exclusion-badge">Excludes PFE6M & PFE6MSPECIAL</span>
+                    </div>
+                    <div class="eligibility-box">
+                        <h4>✅ Eligibility Criteria:</h4>
+                        <ul>
+                            <li>Customer is an existing PureFibre East customer asking to cancel</li>
+                            <li>Customer is <strong>NOT</strong> on the $59/mo acquisition promo offer</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- $20 Offer -->
+                <div class="offer-card">
+                    <div class="offer-header">
+                        <div>
+                            <span class="discount-amount">$20 OFF/month</span>
+                            <span class="duration-badge">12 months</span>
+                        </div>
+                        <span class="promo-code">PFERET20</span>
+                    </div>
+                    <div class="offer-description">
+                        Additional $20 off/mo for 12 months on top of in-market offers
+                        <span class="exclusion-badge">Excludes PFE6M & PFE6MSPECIAL</span>
+                    </div>
+                    <div class="eligibility-box">
+                        <h4>✅ Eligibility Criteria:</h4>
+                        <ul>
+                            <li>Customer is an existing PureFibre East customer asking to cancel</li>
+                            <li>Customer is <strong>NOT</strong> on the $59/mo acquisition promo offer</li>
+                            <li>Customer has <strong>refused the $10 for 12 months offer</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ontario MTM Section -->
+            <div class="region-section">
+                <div class="region-title">🍁 Ontario - Month-to-Month (MTM) Customers</div>
+                
+                <div class="offer-card">
+                    <div class="offer-header">
+                        <div>
+                            <span class="discount-amount">$10 OFF/month</span>
+                            <span class="duration-badge">24 months</span>
+                        </div>
+                        <span class="promo-code">AUTO-APPLIED</span>
+                    </div>
+                    <div class="offer-description">
+                        MTM customers can sign up for a term to get $10 off per month for 24 months
+                    </div>
+                    <div class="notes-box">
+                        <h4>ℹ️ Important Notes:</h4>
+                        <ul>
+                            <li>The discount will <strong>automatically apply</strong> when 24-month term is selected</li>
+                            <li>No manual coupon code required</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quebec Specific Section -->
+            <div class="region-section">
+                <div class="region-title">⚜️ Quebec - Churn Risk Customers</div>
+                
+                <div class="offer-card">
+                    <div class="offer-header">
+                        <div>
+                            <span class="discount-amount">$10 OFF/month</span>
+                        </div>
+                        <span class="promo-code">INTEASTBF10</span>
+                    </div>
+                    <div class="offer-description">
+                        Additional $10 off per month for churn risk customers
+                    </div>
+                    <div class="eligibility-box">
+                        <h4>✅ Eligibility Criteria:</h4>
+                        <ul>
+                            <li>Customer must be identified as a <strong>churn risk</strong></li>
+                            <li>Only applicable to customers paying <strong>$89 or above</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <button class="download-btn" onclick="downloadCSV()">⬇️ Download as CSV</button>
+        </div>
+
+        <div class="footer">
+            Source: TELUS FIFA CSR Customer Retention Offers<br>
+            Last Updated: December 23, 2025
+        </div>
+    </div>
+
+    <script>
+        function downloadCSV() {
+            const csvContent = `Region,Offer Type,Discount Amount,Duration,Promo Code,Eligibility Criteria,Exclusions
+"Ontario & Quebec",PureFibre Internet,$10/month,12 months,PFERET10,"Existing PureFibre East customer asking to cancel; NOT on $59/mo acquisition promo","Excludes PFE6M & PFE6MSPECIAL"
+"Ontario & Quebec",PureFibre Internet,$20/month,12 months,PFERET20,"Existing PureFibre East customer asking to cancel; NOT on $59/mo acquisition promo; Refused $10 offer","Excludes PFE6M & PFE6MSPECIAL"
+Ontario,MTM Term Conversion,$10/month,24 months,AUTO-APPLIED,"MTM customers signing up for 24-month term",""
+Quebec,Churn Risk,$10/month,N/A,INTEASTBF10,"Churn risk customers paying $89 or above",""`;
+
+            const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+            window.fs.downloadFile(blob, 'TELUS_FIFA_CSR_PureFibre_Offers.csv');
+        }
+    </script>
+</body>
+</html>
